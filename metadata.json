@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Remix: Remix: Mile - Tvoj AI poljoprivredni pomoćnik",
+  "description": "Personalizovani AI asistent Mile za poljoprivrednike u Srbiji. Pruža savete o setvi, vremensku prognozu i cene goriva.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera",
+    "display-capture"
+  ]
+}
